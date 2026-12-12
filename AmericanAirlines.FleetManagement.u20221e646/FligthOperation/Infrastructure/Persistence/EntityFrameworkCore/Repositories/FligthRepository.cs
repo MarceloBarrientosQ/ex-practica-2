@@ -1,0 +1,8 @@
+using AmericanAirlines.FleetManagement.u20221e646.FligthOperation.Domain.Model.Aggregates;
+using AmericanAirlines.FleetManagement.u20221e646.FligthOperation.Domain.Repositories;
+using AmericanAirlines.FleetManagement.u20221e646.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
+using AmericanAirlines.FleetManagement.u20221e646.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
+
+namespace AmericanAirlines.FleetManagement.u20221e646.FligthOperation.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
+
+public class FligthRepository(AppDbContext context) : BaseRepository<Fligth>(context), IFlightRepository;

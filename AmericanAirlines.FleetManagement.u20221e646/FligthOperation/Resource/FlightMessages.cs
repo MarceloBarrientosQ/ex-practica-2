@@ -1,0 +1,3 @@
+namespace AmericanAirlines.FleetManagement.u20221e646.FligthOperation.Resource;
+
+public class FlightMessages;

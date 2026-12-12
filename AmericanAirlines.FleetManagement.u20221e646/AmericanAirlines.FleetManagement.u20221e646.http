@@ -1,0 +1,6 @@
+@AmericanAirlines.FleetManagement.u20221e646_HostAddress = http://localhost:5191
+
+GET {{AmericanAirlines.FleetManagement.u20221e646_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
